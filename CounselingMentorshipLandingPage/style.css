@@ -1,0 +1,98 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #fdfdfd;
+}
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background: #eef9ff;
+    align-items: center;
+    animation: fadeIn 1s ease-in;
+}
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+.hero-text p {
+    font-size: 1.2rem;
+}
+.hero-text button {
+    margin-top: 20px;
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.hero-img img {
+    max-width: 300px;
+}
+.benefits ul {
+    list-style: none;
+    padding: 0;
+}
+.benefits li {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+.checklist-img {
+    width: 100px;
+    margin-top: 20px;
+}
+.booking {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #f0f8ff;
+}
+.form-section, .faq-section {
+    margin: 10px;
+    padding: 20px;
+    width: 300px;
+}
+.form-section input, .form-section select, .form-section button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 1rem;
+}
+.faq-box {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.faq-box.highlight {
+    border: 2px solid orange;
+}
+.testimonials .testimonial {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: #eef;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 600px;
+}
+.testimonials img {
+    width: 60px;
+    height: 60px;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
